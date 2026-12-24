@@ -38,8 +38,8 @@ P.A.R.T.H/
 ## Setup
 
 ```bash
-git clone
-cd P.A.R.T.H
+git clone https://github.com/aaditya3301/PARTH.git
+cd PARTH
 
 python -m venv venv
 ```
@@ -66,7 +66,7 @@ Install and configure Ollama:
 ollama pull qwen2.5:1.5b
 ```
 
-Add your NeonDB connection string inside `config.yaml`, then run:
+Set `NEON_DATABASE_URL` in a gitignored `.env` file, not in `config.yaml`. Use a restricted database account and a unique memory session ID; avoid sharing personal conversations across sessions. Camera functionality is disabled by default; enable it only when all people being recorded consent. Then run:
 
 ```bash
 python main.py
@@ -74,6 +74,6 @@ python main.py
 
 ## License
 
-Licensed under the MIT License.
+No license file is present in this repository; check with the author before redistribution.
 
 Built for exploring humanoid robotics and AI companions.
